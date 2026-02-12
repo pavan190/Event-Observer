@@ -1,7 +1,7 @@
 #include <iostream>
 #include <memory>
-#include "Observers.hpp"
-#include "Events.hpp"
+#include "include/Observers.hpp"
+#include "include/Events.hpp"
 
 int main()
 {
