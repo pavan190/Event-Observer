@@ -5,7 +5,7 @@
 
 class Police : public IObserver
 {
-    private: 
+    private:
 
     public:
     Police(){};
